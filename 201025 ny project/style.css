@@ -1,13 +1,15 @@
 body {
-    background-image: url(Hero\ Section\ Baggrund.png);background-repeat: no-repeat;
-    border: 40px solid rgb(40, 40, 40);margin: 0%;
+    background-image: url(Hero\ Section\ Baggrund.png);
+    background-repeat: no-repeat;
+    border: 40px solid rgb(40, 40, 40);
+    margin: 0%;
     background-color: rgb(29, 29, 29);
     text-align: center;
     font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
     flex: center
-    
 }
-p{
+
+p {
     color: white;
 }
 
@@ -18,62 +20,63 @@ button {
     padding: 15px 15px;
     color: white;
 }
-img{
+
+img {
     width: 150px;
     height: 50px;
 
 
 }
 
-        .container-1 {
-            display: flex;
-            align-items: flex-start;
-        }
+.container-1 {
+    display: flex;
+    align-items: flex-start;
+}
 
-        .box-1 {
-            flex: 1;
-            order: 1;
-            padding-left: 100px;
+.box-1 {
+    flex: 1;
+    order: 1;
+    padding-left: 100px;
 
-        }
+}
 
-        .box-2 {
-            flex: 1;
-            order: 2;
-            padding-left: 280px;
-        }
+.box-2 {
+    flex: 1;
+    order: 2;
+    padding-left: 280px;
+}
 
-        .box-3 {
-            flex: 1;
-            order: 3;
-        }
+.box-3 {
+    flex: 1;
+    order: 3;
+}
 
-            .box-4 {
-            flex: 1;
-            order: 4;
-        }
+.box-4 {
+    flex: 1;
+    order: 4;
+}
 
-            .box-5 {
-            flex: 1;
-            order: 5;
-        }
+.box-5 {
+    flex: 1;
+    order: 5;
+}
 
-            .box-6 {
-            flex: 1;
-            order: 6;
-        }
+.box-6 {
+    flex: 1;
+    order: 6;
+}
 
-            .box-7 {
-            flex: 1;
-            order: 7;
-            padding-right: 280px;
-        }
+.box-7 {
+    flex: 1;
+    order: 7;
+    padding-right: 280px;
+}
 
-            .box-8 {
-            flex: 1;
-            order: 8;
-            padding-right: 100px;
-        }
+.box-8 {
+    flex: 1;
+    order: 8;
+    padding-right: 100px;
+}
 
 .box-8 button {
     background-color: #b1ff53;
@@ -82,65 +85,66 @@ img{
     padding-left: 20px;
     padding-right: 20px;
 }
-      h1 {
-        color: white;
-        padding-top: 100px;
-      }
 
-    span {
-        background-color: #3f3f3f;
-        padding: 5px;
-        border-radius: 5px;
-        color: rgb(255, 255, 255);
+h1 {
+    color: white;
+    padding-top: 100px;
+}
+
+span {
+    background-color: #3f3f3f;
+    padding: 5px;
+    border-radius: 5px;
+    color: rgb(255, 255, 255);
+}
+
+#middle {
+    padding-top: 20px;
+    background-color: #242424;
+    width: fit-content;
+    margin: auto;
+    height: 40px;
+    border-radius: 10px;
+    padding-left: 30px;
+    padding-right: 30px;
+    color: #848484;
+}
+
+
+#buttoncontact {
+    background-color: #b1ff53;
+    color: #242424;
+}
+
+#trusted {
+    color: white;
+    font-size: x-small;
+    padding-bottom: 0px;
+    border-radius: 20px;
+    background-color: #010101;
+    width: fit-content;
+    margin: auto;
+    margin-top: 300px;
+    padding: 10px;
+
+}
+
+.Container-2 {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    background-color: #242424;
+    padding: 10px;
+}
+
+
+
+
+
+@media (max-width: 768px) {
+    body {
+        background-color: rgb(116, 145, 108);
+        ;
+
     }
-    #middle {
-        padding-top: 20px;
-        background-color: #242424;
-        width: fit-content;
-        margin: auto;
-        height: 40px;
-        border-radius: 10px;
-        padding-left: 30px;
-        padding-right: 30px;
-        color: #848484;
-    }
-    
-
-       #buttoncontact {
-        background-color: #b1ff53;
-        color: #242424;
-       }
-
-       #trusted {
-        color: white;
-        font-size: x-small;
-        padding-bottom: 0px;
-        border-radius: 20px;
-        background-color: #010101;
-        width: fit-content;
-        margin: auto;
-        margin-top: 300px;
-        padding: 10px;
-
-       }
-
-       .Container-2 {
-        display: flex;
-        align-items: flex-start;
-        justify-content: space-between;
-        background-color: #242424;
-        padding: 10px;
-       }
-
-       
-    
-
-
-       @media (max-width: 768px) {
-        body {
-            background-color: rgb(116, 145, 108);
-            ;
-
-        }
-          }
-       
+}
